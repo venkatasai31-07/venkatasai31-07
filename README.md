@@ -10,7 +10,40 @@
 ## ⚡ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,java,js,ts,tensorflow,pytorch,sklearn,fastapi,flask,react,postgres,mysql,matlab,bash,git,docker,linux,aws&perline=10" alt="Tech stack" />
+
+**Languages & Web**
+
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,vite,tailwind,fastapi,flask&perline=10" alt="python, js, ts, html, css, react, nextjs, vite, tailwind, fastapi, flask" />
+
+**Data & Analytics**
+
+  <img src="https://img.shields.io/badge/SQL-21262D?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-21262D?style=for-the-badge" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-21262D?style=for-the-badge" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-21262D?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-21262D?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Plotly-21262D?style=for-the-badge" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Streamlit-21262D?style=for-the-badge" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Tableau-21262D?style=for-the-badge" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-21262D?style=for-the-badge" alt="Excel" />
+  <img src="https://img.shields.io/badge/Selenium-21262D?style=for-the-badge" alt="Selenium" />
+  <img src="https://img.shields.io/badge/BeautifulSoup-21262D?style=for-the-badge" alt="BeautifulSoup" />
+
+**Machine Learning & AI**
+
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv&perline=10" alt="sklearn, opencv" />
+
+  <img src="https://img.shields.io/badge/LangChain-21262D?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/FAISS-21262D?style=for-the-badge" alt="FAISS" />
+  <img src="https://img.shields.io/badge/RAG-21262D?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Gemini%20API-21262D?style=for-the-badge" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/SentenceTransformers-21262D?style=for-the-badge" alt="SentenceTransformers" />
+  <img src="https://img.shields.io/badge/YOLOv8-21262D?style=for-the-badge" alt="YOLOv8" />
+
+**Databases & Tools**
+
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,docker,aws,githubactions,git&perline=10" alt="postgres, sqlite, supabase, docker, aws, githubactions, git" />
+
 </div>
 
 ## 🚀 Featured Projects
