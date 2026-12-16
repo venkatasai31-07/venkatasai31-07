@@ -1,67 +1,41 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=50&pause=1000&color=79C0FF&center=true&vCenter=true&width=800&height=120&lines=Hi+there,+I'm+Venkata+Sai!+%F0%9F%91%8B;Aspiring+Data+Scientist+;Data+Analyst" alt="Venkata Sai Penumudi Banner" />
-</div>
+# Venkata Sai Penumudi
 
-<h3 align="center">Welcome to my Digital Laboratory 🔬</h3>
+**Software, Data & AI Engineer** · B.Tech Computer Science, 2026
 
-<p align="center">
-  <a href="https://github.com/venkatasai31-07">
-    <img src="https://komarev.com/ghpvc/?username=venkatasai31-07&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  </a>
-</p>
+I build data pipelines, RAG applications and full-stack web apps with Python, SQL, FastAPI and React.
 
----
+[Portfolio](https://venkatasai31-07.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkata-sai-penumudi/) · [Kaggle](https://www.kaggle.com/venkatasai31) · [Email](mailto:Penumudivenkatasai3107@gmail.com)
 
-### 👨‍🎓 About Me
+## Featured projects
 
-```python
-class Student:
-    def __init__(self):
-        self.name = "Venkata Sai Penumudi"
-        self.role = "Aspiring Data Scientist & Data Analyst"
-        self.passions = ["Machine Learning", "Data Analysis", "Artificial Intelligence"]
-        
-    def current_status(self):
-        return {
-            "learning": ["Deep Learning", "NLP", "Advanced Statistics"],
-            "seeking": "Internships & Open Source Collaborations",
-            "coffee_intake": "High ☕"
-        }
-```
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**LeadPulse AI**](https://fastflex-leadflow-web-xzxq.onrender.com) | CRM with lead intake, scoring and Gemini-assisted replies (live demo) | Gemini, FastAPI, React |
+| [**Smart Data Analyst Agent**](https://github.com/venkatasai31-07/smart-data-analyst-agent) | Upload a CSV or Excel file and query, chart and clean it in plain language | FastAPI, LangChain, FAISS, React |
+| [**PrepGenius**](https://github.com/venkatasai31-07/PrepGenius) | Question answering over study material using retrieval-augmented generation | Python, Endee, Gemini |
+| [**FitFare**](https://github.com/venkatasai31-07/FitFare-Project) | Scrapes and analyses the Bengaluru fitness-centre market | Selenium, Pandas, Streamlit |
+| [**Store Intelligence**](https://github.com/venkatasai31-07/Purplle-Tech) | Turns retail CCTV footage into visitor and conversion analytics | YOLOv8, DeepSORT, FastAPI |
+| [**Credit Card Fraud Detection**](https://github.com/venkatasai31-07/Credit-card-Fraud-Detection) | Classification on highly imbalanced transaction data | scikit-learn, Pandas |
 
-### 🧠 Core Competencies & Tools
+## Experience
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,r,tensorflow,pytorch,postgres,mysql,matlab,bash,git,docker,linux,aws&perline=6" alt="Tech Stack"/>
-  </a>
-</p>
+| Role | Company | Period |
+| :--- | :--- | :--- |
+| Software & AI Evaluation Specialist (contract) | Handshake AI | Jun – Aug 2026 |
+| Software Operations & Quality Evaluation Specialist | Scaler AI Labs | Feb – May 2026 |
+| Software Engineering & Data Analytics Intern | Uber × upGrad & MentorMind | Aug – Oct 2025 |
+| Coding Expert, Software Quality & Debugging | Outlier AI | Oct – Dec 2024 |
 
-### 📈 GitHub Analytics
+## Skills
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=venkatasai31-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkatasai31-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" width="48%" />
-</div>
+- **Languages:** Python, SQL, Java, JavaScript, TypeScript
+- **Data & ML:** Pandas, NumPy, scikit-learn, Tableau, Power BI, Excel
+- **AI:** RAG, LangChain, FAISS, Gemini API
+- **Web:** React, FastAPI, Flask, PostgreSQL
+- **Tools:** Git, Docker, Linux, AWS, Pytest
 
-<br>
+## Certifications
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=venkatasai31-07&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=79C0FF&currStreakNum=C9D1D9" alt="GitHub Streak" />
-</div>
-
----
-
-### 📫 Let's Connect!
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/venkata-sai-penumudi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/venkatasai31"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="mailto:Penumudivenkatasai3107@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
-
-<br>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=79C0FF&center=true&vCenter=true&width=435&lines=import+pandas+as+pd;df.describe();model.fit(X_train,+y_train);Predictions+ready!+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+- Data Science with Machine Learning, upGrad × Lovely Professional University (2026)
+- Python, Data Science & Machine Learning, CipherSchools (2024)
+- Become a Data Scientist & Statistical Analysis, LinkedIn Learning (2023)
