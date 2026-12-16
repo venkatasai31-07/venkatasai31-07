@@ -1,41 +1,68 @@
-# Venkata Sai Penumudi
+<div align="center">
+  <img src="terminal.svg" width="100%" alt="Venkata Sai Penumudi, Aspiring Data Scientist and Data Analyst, open to full-time roles" />
+  <br><br>
+  <a href="https://venkatasai31-07.github.io/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/venkata-sai-penumudi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/venkatasai31"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="mailto:Penumudivenkatasai3107@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
 
-**Software, Data & AI Engineer** · B.Tech Computer Science, 2026
+## ⚡ Tech Stack
 
-I build data pipelines, RAG applications and full-stack web apps with Python, SQL, FastAPI and React.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,java,js,ts,tensorflow,pytorch,sklearn,fastapi,flask,react,postgres,mysql,matlab,bash,git,docker,linux,aws&perline=10" alt="Tech stack" />
+</div>
 
-[Portfolio](https://venkatasai31-07.github.io/) · [LinkedIn](https://www.linkedin.com/in/venkata-sai-penumudi/) · [Kaggle](https://www.kaggle.com/venkatasai31) · [Email](mailto:Penumudivenkatasai3107@gmail.com)
+## 🚀 Featured Projects
 
-## Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [**LeadPulse AI**](https://fastflex-leadflow-web-xzxq.onrender.com) | CRM with lead intake, scoring and Gemini-assisted replies (live demo) | Gemini, FastAPI, React |
-| [**Smart Data Analyst Agent**](https://github.com/venkatasai31-07/smart-data-analyst-agent) | Upload a CSV or Excel file and query, chart and clean it in plain language | FastAPI, LangChain, FAISS, React |
-| [**PrepGenius**](https://github.com/venkatasai31-07/PrepGenius) | Question answering over study material using retrieval-augmented generation | Python, Endee, Gemini |
-| [**FitFare**](https://github.com/venkatasai31-07/FitFare-Project) | Scrapes and analyses the Bengaluru fitness-centre market | Selenium, Pandas, Streamlit |
-| [**Store Intelligence**](https://github.com/venkatasai31-07/Purplle-Tech) | Turns retail CCTV footage into visitor and conversion analytics | YOLOv8, DeepSORT, FastAPI |
-| [**Credit Card Fraud Detection**](https://github.com/venkatasai31-07/Credit-card-Fraud-Detection) | Classification on highly imbalanced transaction data | scikit-learn, Pandas |
+### [📊 Smart Data Analyst](https://github.com/venkatasai31-07/smart-data-analyst-agent)
+Query, chart and clean data in plain language.
 
-## Experience
+`FastAPI` `LangChain` `React`
 
-| Role | Company | Period |
-| :--- | :--- | :--- |
-| Software & AI Evaluation Specialist (contract) | Handshake AI | Jun – Aug 2026 |
-| Software Operations & Quality Evaluation Specialist | Scaler AI Labs | Feb – May 2026 |
-| Software Engineering & Data Analytics Intern | Uber × upGrad & MentorMind | Aug – Oct 2025 |
-| Coding Expert, Software Quality & Debugging | Outlier AI | Oct – Dec 2024 |
+</td>
+<td width="50%" valign="top">
 
-## Skills
+### [🎓 PrepGenius](https://github.com/venkatasai31-07/PrepGenius)
+RAG study assistant powered by Gemini.
 
-- **Languages:** Python, SQL, Java, JavaScript, TypeScript
-- **Data & ML:** Pandas, NumPy, scikit-learn, Tableau, Power BI, Excel
-- **AI:** RAG, LangChain, FAISS, Gemini API
-- **Web:** React, FastAPI, Flask, PostgreSQL
-- **Tools:** Git, Docker, Linux, AWS, Pytest
+`Python` `RAG` `Gemini`
 
-## Certifications
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Data Science with Machine Learning, upGrad × Lovely Professional University (2026)
-- Python, Data Science & Machine Learning, CipherSchools (2024)
-- Become a Data Scientist & Statistical Analysis, LinkedIn Learning (2023)
+### [🏋️ FitFare](https://github.com/venkatasai31-07/FitFare-Project)
+Market analysis of Bengaluru fitness centres.
+
+`Selenium` `Pandas` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### [💳 Fraud Detection](https://github.com/venkatasai31-07/Credit-card-Fraud-Detection)
+Machine learning on highly imbalanced data.
+
+`scikit-learn` `Pandas`
+
+</td>
+</tr>
+</table>
+
+## 📈 GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=venkatasai31-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkatasai31-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" width="48%" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=venkatasai31-07&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=79C0FF&currStreakNum=C9D1D9" alt="GitHub Streak" />
+</div>
